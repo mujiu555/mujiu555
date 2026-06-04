@@ -1,12 +1,15 @@
 
 ## Hi there 👋
 
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mujiu555)
+
 ## "Hello, world!"
 
 This is my personal page hosted on GitHub pages, powered by myself.
 
 Which records some of my works and articles.
 Derived from [My repository](https://github.com/mujiu555/Wishful-Thinking) manually.
+(It's private by now, because of some unpleasure argument with my locally contacts)
 
 ### Self Intro
 
@@ -66,7 +69,7 @@ Here is a brief introduction about myself:
 - Software is not the only thing I am interested in, I also have some experience in hardware:
   - Embedded programming,
   - Actually, I have no hardware or electronic courses before teaching myself on my own,
-- 尽管如此, 我非常不学无术, 轻喷谢谢喵
+- 尽管如此, 因为我非常不学无术, 轻喷谢谢喵
 
 #### GitHub: [mujiu555](https://github.com/mujiu555)
 
@@ -78,3 +81,7 @@ but "he", "she", "they", "MuJiu" or "MeowYou" is preferred.
 
 QQ group: 1077125510
 Zhihu: [猫柚](https://www.zhihu.com/people/猫柚)
+
+### Visited
+
+![visitors](https://visitor-badge.glitch.me/badge?page_id=mujiu555&left_color=green&right_color=red)
